@@ -1,0 +1,18 @@
+# Gradle & Build outputs
+.gradle/
+.kotlin/
+.build-outputs/
+build/
+app/build/
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Local configuration
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+.cxx/
