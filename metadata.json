@@ -1,0 +1,8 @@
+{
+  "name": "প্রথম শিক্ষা",
+  "description": "Prothom Shikkha (প্রথম শিক্ষা) — Offline-first interactive Bengali and English children's learning book app with alphabet, numbers 1-100, math, stories, poems, two-mode voice narration, games, quizzes, and parent mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

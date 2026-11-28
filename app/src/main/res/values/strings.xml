@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">প্রথম শিক্ষা</string>
+    <string name="app_name_en">PROTHOM SHIKKHA</string>
+    <string name="app_tagline">শিখি • খেলি • জানি</string>
+    <string name="welcome_heading">প্রথম শিক্ষায় স্বাগতম!</string>
+    <string name="welcome_subtitle">Learn, Play &amp; Discover Together</string>
+    <string name="start_learning">শেখা শুরু করি</string>
+    <string name="start_learning_en">Start Learning</string>
+    <string name="parent_mode">অভিভাবক মোড</string>
+    <string name="parent_mode_en">Parent Mode</string>
+    <string name="cd_app_logo">প্রথম শিক্ষা অ্যাপ লোগো</string>
+    <string name="cd_welcome_art">বই পড়ছে শিশুরা</string>
+    <string name="cd_back">ফিরে যাও</string>
+    <string name="cd_full_page_narration">পুরো পাতা শুনুন</string>
+    <string name="cd_bookmark">বুকমার্ক</string>
+    <string name="cd_home">মূল পাতা</string>
+    <string name="privacy_summary">প্রথম শিক্ষা শিশুদের জন্য নিরাপদ অফলাইন-ফার্স্ট অ্যাপ। কোনো বিজ্ঞাপন, ট্র্যাকিং বা অপ্রয়োজনীয় ব্যক্তিগত তথ্য সংগ্রহ নেই।</string>
+</resources>
